@@ -17,7 +17,7 @@ import simd
 ///        X = (u - cx) * d / fx ; Y = (v - cy) * d / fy ; Z = d
 ///   3. La distance euclidienne entre les deux points 3D obtenus est la
 ///      longueur réelle, quelle que soit l'orientation du poisson par
-///      rapport à la caméra — pas besoin qu'il soit parallèle au capteur.
+///      rapport à la caméra - pas besoin qu'il soit parallèle au capteur.
 final class ARDepthMeasurer: NSObject, ObservableObject, ARSessionDelegate {
     @Published private(set) var isDepthAvailable = false
     @Published private(set) var latestFrame: ARFrame?

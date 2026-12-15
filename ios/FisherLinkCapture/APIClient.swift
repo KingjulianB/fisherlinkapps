@@ -1,7 +1,7 @@
 import Foundation
 
 /// Client minimal pour le serveur Fisher Link existant (même API que
-/// l'app web — voir ha-addon/peche/public/js/api.js pour l'équivalent JS).
+/// l'app web - voir ha-addon/peche/public/js/api.js pour l'équivalent JS).
 final class APIClient {
     static let shared = APIClient()
 

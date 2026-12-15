@@ -38,7 +38,7 @@ struct CaptureView: View {
         }
         .onAppear {
             if !ARDepthMeasurer.deviceSupportsDepth() {
-                state = .error("Cet appareil n'a pas de capteur LiDAR/profondeur — la mesure de longueur réelle nécessite un iPhone 12 Pro ou plus récent (modèle Pro).")
+                state = .error("Cet appareil n'a pas de capteur LiDAR/profondeur - la mesure de longueur réelle nécessite un iPhone 12 Pro ou plus récent (modèle Pro).")
             }
         }
     }
@@ -74,7 +74,7 @@ struct CaptureView: View {
         case .identifying:
             banner("Identification en cours…")
         case .result(let r):
-            banner(String(format: "%@ — %.0f%% confiance — %.2f kg%@",
+            banner(String(format: "%@ - %.0f%% confiance - %.2f kg%@",
                            r.especeFr, Double(r.confiancePct), r.poidsKg,
                            r.poidsFiable ? "" : " (poids indicatif, coefficients non vérifiés)"))
         case .error(let message):

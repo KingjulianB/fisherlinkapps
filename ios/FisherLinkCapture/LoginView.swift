@@ -11,7 +11,7 @@ struct LoginView: View {
 
     var body: some View {
         VStack(spacing: 16) {
-            Text("Fisher Link — Capture")
+            Text("Fisher Link - Capture")
                 .font(.title2.bold())
 
             TextField("Email", text: $email)

@@ -1,7 +1,7 @@
 import ARKit
 import SwiftUI
 
-/// Enrobe ARSCNView pour SwiftUI. Affiche juste le flux caméra AR — la
+/// Enrobe ARSCNView pour SwiftUI. Affiche juste le flux caméra AR - la
 /// mesure elle-même est faite par ARDepthMeasurer à partir des ARFrame
 /// que la session lui transmet (ARDepthMeasurer est le session delegate).
 struct ARViewContainer: UIViewRepresentable {
